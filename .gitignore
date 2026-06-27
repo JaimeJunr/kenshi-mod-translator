@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.mod
+*.rt
+strings*.json
+/dist/
+/out/
